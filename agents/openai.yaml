@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spatial Joy 500 Token Claim"
+  short_description: "Claim the Spatial Joy 2026 Rokid USD 500 competition Token"
+  default_prompt: "Use spatial-joy-500-token to continue claiming the Spatial Joy 2026 Rokid USD 500 Token and verify that the quota is visible."
